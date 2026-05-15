@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StayAwake • Monitor</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <div class="min-h-screen max-w-7xl mx-auto px-4 py-6 space-y-6">
+    <!-- Encabezado -->
+    <header class="flex items-center justify-between">
+      <h1 class="text-2xl font-bold">Monitor de Fatiga del Conductor</h1>
+      <div class="flex items-center gap-3">
+        <label class="text-sm">Modo malla:</label>
+        <select id="modoMalla" class="px-3 py-2 border rounded">
+          <option value="simple">Malla Simple</option>
+          <option value="detallada">Malla Detallada</option>
+          <option value="oscuro">Dark</option>
+        </select>
+        <button id="btnReiniciar" class="px-4 py-2 bg-indigo-600 text-white rounded hover:bg-indigo-700">
+          Reiniciar Contadores
+        </button>
+        <button id="toggleTheme" class="px-3 py-2 rounded border hover:bg-gray-100">
+          Cambiar tema
+        </button>
+      </div>
+    </header>
+
+    <!-- Layout -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Columna izquierda (video + métricas) -->
+      <div class="lg:col-span-2 space-y-6">
+        <!-- Video -->
+        <div class="bg-white rounded-xl shadow p-4">
+          <div class="w-80 mx-auto bg-black rounded-lg overflow-hidden">  <!-- 320 px -->
+            <img src="{{ url_for('video_feed') }}" class="w-full h-auto object-contain"/>
+          </div>
+        </div>
+
+
+        <!-- Nivel de fatiga -->
+        <div class="bg-white rounded-xl shadow p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-base font-semibold">Nivel de Fatiga</h3>
+            <span id="estadoAlerta"
+                  class="text-xs font-semibold inline-block py-1 px-2 rounded-full text-white bg-green-500">
+              NORMAL
+            </span>
+          </div>
+          <div class="w-full h-2 bg-gray-200 rounded">
+            <div id="barraFatiga" class="h-2 bg-green-500 rounded" style="width:0%"></div>
+          </div>
+          <div class="flex justify-end mt-2">
+            <span id="nivelFatiga" class="text-sm font-semibold text-green-600">0%</span>
+          </div>
+        </div>
+
+        <!-- Tarjetas -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="bg-white rounded-xl shadow p-4">
+            <p class="text-xs text-gray-500">Parpadeos Largos</p>
+            <p id="contadorParpadeos" class="text-2xl font-bold text-blue-600">0</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <p class="text-xs text-gray-500">Bostezos</p>
+            <p id="contadorBostezos" class="text-2xl font-bold text-yellow-600">0</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <p class="text-xs text-gray-500">Microsueños</p>
+            <p id="contadorMicrosueños" class="text-2xl font-bold text-red-600">0</p>
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <p class="text-xs text-gray-500">Cabeceos</p>
+            <p id="contadorCabeceos" class="text-2xl font-bold text-purple-600">0</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna derecha (gráfico + historial JSON) -->
+      <div class="space-y-6">
+        <!-- Gráfico -->
+        <div class="bg-white rounded-xl shadow p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-base font-semibold">Historial de Eventos</h3>
+          </div>
+          <div class="h-80">
+            <canvas id="eventosChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Historial JSON -->
+        <div class="bg-white rounded-xl shadow p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-semibold">Eventos recientes (JSON)</h3>
+            <button id="btnRefrescarHist" class="text-xs px-2 py-1 rounded border hover:bg-gray-50">
+              Refrescar
+            </button>
+          </div>
+          <ul id="listaEventos" class="mt-3 space-y-2 max-h-64 overflow-auto">
+            <!-- items dinámicos -->
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let eventosChart = null;
+    let alarma = null;
+
+    // Leyenda en "píldora" y línea con área
+    function initChart() {
+      const ctx = document.getElementById("eventosChart").getContext("2d");
+      eventosChart = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels: [],
+          datasets: [{
+            label: "Nivel de Fatiga",
+            data: [],
+            borderColor: "#16a34a",
+            backgroundColor: "rgba(22,163,74,0.15)",
+            borderWidth: 3,
+            pointRadius: 2,
+            tension: 0.25,
+            fill: true
+          }]
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: {
+              display: true,
+              labels: { usePointStyle: true, pointStyle: "line", boxWidth: 18, padding: 14, color: "#111827" }
+            },
+            tooltip: {
+              backgroundColor: "rgba(17,24,39,0.9)",
+              titleColor: "#f9fafb",
+              bodyColor: "#e5e7eb",
+              displayColors: false
+            }
+          },
+          scales: {
+            y: { beginAtZero: true, max: 100, ticks: { color: "#374151" }, grid: { color: "rgba(55,65,81,0.15)" } },
+            x: { ticks: { color: "#374151", maxRotation: 0, autoSkip: true, maxTicksLimit: 6 }, grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // Cambiar tema del gráfico
+    const applyTheme = (dark) => {
+      if (!eventosChart) return;
+      const text = dark ? "#e5e7eb" : "#111827";
+      const grid = dark ? "rgba(229,231,235,0.15)" : "rgba(55,65,81,0.15)";
+      const ds = eventosChart.data.datasets[0];
+      ds.borderColor = dark ? "#6366f1" : "#16a34a";
+      ds.backgroundColor = dark ? "rgba(99,102,241,0.15)" : "rgba(22,163,74,0.15)";
+      eventosChart.options.plugins.legend.labels.color = text;
+      eventosChart.options.scales.y.ticks.color = text;
+      eventosChart.options.scales.x.ticks.color = text;
+      eventosChart.options.scales.y.grid.color = grid;
+      eventosChart.update();
+    };
+
+    // UI principal (reutiliza tus IDs/endpoint /estadisticas)
+    function actualizarUI(data) {
+      if (!alarma) { try { alarma = new Audio("/static/sounds/alarma.wav"); alarma.load(); } catch(e){} }
+
+      document.getElementById("contadorParpadeos").textContent = data.contadores.parpadeos_largos ?? 0;
+      document.getElementById("contadorBostezos").textContent   = data.contadores.bostezos ?? 0;
+      document.getElementById("contadorMicrosueños").textContent= data.contadores.microsueños ?? 0;
+      document.getElementById("contadorCabeceos").textContent   = data.contadores.cabeceos ?? 0;
+
+      const nivel = data.nivel_fatiga ?? 0;
+      document.getElementById("nivelFatiga").textContent = `${nivel.toFixed(1)}%`;
+      const barra = document.getElementById("barraFatiga");
+      const estado = document.getElementById("estadoAlerta");
+      barra.style.width = `${nivel}%`;
+
+      let color = "bg-green-500";
+      if (data.estado === "PELIGRO") { color = "bg-red-600"; alarma && alarma.play().then(()=>{alarma.loop=true}).catch(()=>{}); }
+      else {
+        alarma && (alarma.pause(), alarma.currentTime=0);
+        color = data.estado === "ALERTA" ? "bg-yellow-500"
+              : data.estado === "PRECAUCIÓN" ? "bg-orange-500" : "bg-green-500";
+      }
+      estado.textContent = data.estado ?? "NORMAL";
+      estado.className = "text-xs font-semibold inline-block py-1 px-2 rounded-full text-white " + color;
+      barra.className = "h-2 rounded " + color;
+
+      if (eventosChart) {
+        const t = new Date().toLocaleTimeString();
+        eventosChart.data.labels.push(t);
+        eventosChart.data.datasets[0].data.push(nivel);
+        if (eventosChart.data.labels.length > 24) {
+          eventosChart.data.labels.shift();
+          eventosChart.data.datasets[0].data.shift();
+        }
+        eventosChart.update();
+      }
+    }
+
+    // Cargar historial desde JSON
+    async function cargarHistorial() {
+      try {
+       
+        const res = await fetch("/historial");
+        const eventos = await res.json();
+        renderHistorial(eventos);
+      } catch (e) {
+        console.error("No se pudo cargar historial:", e);
+      }
+    }
+
+    function renderHistorial(eventos) {
+      const ul = document.getElementById("listaEventos");
+      ul.innerHTML = "";
+      const fmt = (e) => {
+        const tipo = e.tipo || "evento";
+        const fecha = e.fecha || "";
+        const hora = e.hora || "";
+        const dur = e.duracion != null ? ` • ${Number(e.duracion).toFixed(2)} s` : "";
+        const badge =
+          tipo.includes("parpadeo") ? "bg-blue-100 text-blue-700" :
+          tipo.includes("bostezo")  ? "bg-yellow-100 text-yellow-700" :
+          tipo.includes("micro")    ? "bg-red-100 text-red-700" :
+          "bg-purple-100 text-purple-700";
+        return `
+          <li class="flex items-center justify-between p-2 rounded border">
+            <span class="text-sm">
+              <span class="px-2 py-0.5 rounded ${badge}">${tipo}</span>
+              <span class="ml-2 text-gray-600">${fecha} ${hora}${dur}</span>
+            </span>
+          </li>`;
+      };
+      (eventos || []).slice(-30).reverse().forEach(ev => { ul.insertAdjacentHTML("beforeend", fmt(ev)); });
+    }
+
+    // Polling
+    function actualizarEstadisticas() {
+      fetch("/estadisticas")
+        .then(r => r.json())
+        .then(data => actualizarUI(data))
+        .catch(console.error);
+    }
+
+    // Eventos DOM
+    document.addEventListener("DOMContentLoaded", () => {
+      const modoSelector = document.getElementById("modoMalla");
+      const videoImg = document.querySelector("img[src*='video_feed']");
+      modoSelector.addEventListener("change", function () {
+        const modo = this.value;
+        videoImg.src = `{{ url_for('video_feed') }}?modo=${modo}`;
+      });
+
+      document.getElementById("btnReiniciar").addEventListener("click", () => {
+        fetch("/resetear_contadores", { method: "POST" })
+          .then(r => r.json())
+          .then(d => {
+            if (d.success) {
+              actualizarUI({
+                contadores: { parpadeos_largos: 0, bostezos: 0, microsueños: 0, cabeceos: 0 },
+                nivel_fatiga: 0, estado: "NORMAL"
+              });
+              alarma && (alarma.pause(), alarma.currentTime=0);
+            }
+          });
+      });
+
+      document.getElementById("toggleTheme").addEventListener("click", () => {
+        const dark = document.body.classList.toggle("bg-gray-900");
+        document.body.classList.toggle("text-gray-100");
+        applyTheme(dark);
+      });
+
+      document.getElementById("btnRefrescarHist").addEventListener("click", cargarHistorial);
+
+      initChart();
+      actualizarEstadisticas();
+      setInterval(actualizarEstadisticas, 1000);
+      cargarHistorial();
+      setInterval(cargarHistorial, 5000);
+    });
+  </script>
+</body>
+</html>

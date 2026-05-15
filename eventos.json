@@ -1,0 +1,1127 @@
+[
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-11",
+        "hora": "00:01:33",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-11",
+        "hora": "00:01:34",
+        "duracion": 1.0
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-11",
+        "hora": "00:01:38",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:45:45"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:45:46",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:45:50",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:45:55",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:01",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:06",
+        "duracion": 0.5833333333333334
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:46:09",
+        "duracion": 2.8333333333333335
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:12",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:17",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:25",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:31",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:46:54",
+        "duracion": 7.5
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:46:56",
+        "duracion": 2.875
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:58"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:59",
+        "duracion": 1.1666666666666667
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:46:59"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:00",
+        "duracion": 1.25
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:01"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:02",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:03",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:04",
+        "duracion": 1.4583333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:47:19",
+        "duracion": 17.791666666666668
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:20",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:21",
+        "duracion": 0.7916666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:24",
+        "duracion": 1.0833333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:25",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:27",
+        "duracion": 0.9166666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:28",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:38"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:47:38",
+        "duracion": 12.666666666666666
+    },
+    {
+        "tipo": "bostezo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:40"
+    },
+    {
+        "tipo": "bostezo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:41"
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:42"
+    },
+    {
+        "tipo": "bostezo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:44"
+    },
+    {
+        "tipo": "bostezo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:49"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:47:51",
+        "duracion": 14.75
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:54"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:47:54",
+        "duracion": 3.0416666666666665
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:55",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:56"
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:47:57"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:47:58",
+        "duracion": 2.5
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:48:05",
+        "duracion": 7.791666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:06",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:48:10",
+        "duracion": 4.125
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:11",
+        "duracion": 0.6666666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:12",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:12",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:48:15",
+        "duracion": 2.75
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:16",
+        "duracion": 1.9583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:18",
+        "duracion": 1.4583333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:48:21",
+        "duracion": 3.8333333333333335
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:21",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:24",
+        "duracion": 0.875
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:26",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:27"
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:28"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:51",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:54",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:58",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:48:59",
+        "duracion": 1.1666666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:00",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:02",
+        "duracion": 1.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:04",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:05",
+        "duracion": 0.75
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:22",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:25",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:32",
+        "duracion": 0.7916666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:34",
+        "duracion": 1.2083333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:49:48",
+        "duracion": 2.875
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:48",
+        "duracion": 1.0833333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:49:51",
+        "duracion": 2.0416666666666665
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:53",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:55",
+        "duracion": 1.0416666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:57",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:57",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:49:59",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:02",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:06",
+        "duracion": 1.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:08",
+        "duracion": 1.2083333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:12",
+        "duracion": 0.5833333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:23",
+        "duracion": 1.5416666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:32",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:32",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:32",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:40",
+        "duracion": 1.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:50:43",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:13",
+        "duracion": 0.7083333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:23",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:39",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:40",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:53",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:51:59",
+        "duracion": 0.5833333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:01",
+        "duracion": 1.1666666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:20",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:42",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:49",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:54",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:52:56",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:53:03",
+        "duracion": 1.4583333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:53:05",
+        "duracion": 2.0833333333333335
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:53:13",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:53:47",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:14",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:15",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:31",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:38",
+        "duracion": 1.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:40",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:47",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:54:51",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:55:34",
+        "duracion": 5.333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:55:49",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:55:53",
+        "duracion": 2.875
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:55:55",
+        "duracion": 1.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:00",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:03",
+        "duracion": 1.7916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:12",
+        "duracion": 1.2083333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:15",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:15",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:17",
+        "duracion": 1.7083333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:47",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:56:56",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:56:59",
+        "duracion": 4.083333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:10",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:41",
+        "duracion": 1.0833333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:42",
+        "duracion": 0.8333333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:43",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:44",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:57:46",
+        "duracion": 3.125
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "22:57:50",
+        "duracion": 2.875
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:51",
+        "duracion": 1.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:57:59",
+        "duracion": 0.7916666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:01",
+        "duracion": 1.8333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:01",
+        "duracion": 0.5416666666666666
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:05",
+        "duracion": 1.2083333333333333
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:30"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:31",
+        "duracion": 1.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:32",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:32",
+        "duracion": 0.5
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:33",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:58:57",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:19",
+        "duracion": 1.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:20",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:22",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:22",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:24",
+        "duracion": 0.8333333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:25",
+        "duracion": 0.875
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:34"
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:42"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:48",
+        "duracion": 1.8333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:52",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:53",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "22:59:55",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:00:00",
+        "duracion": 2.4166666666666665
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:00:01",
+        "duracion": 1.5833333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:00:05",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:01:07",
+        "duracion": 19.541666666666668
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:10"
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:26",
+        "duracion": 1.5416666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:26",
+        "duracion": 0.7083333333333334
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:27"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:01:31",
+        "duracion": 6.333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:32",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:01:34",
+        "duracion": 2.6666666666666665
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:01:36",
+        "duracion": 2.0416666666666665
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:38",
+        "duracion": 1.9583333333333333
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:01:41",
+        "duracion": 3.0833333333333335
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:43",
+        "duracion": 0.4583333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:01:56",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:02:04",
+        "duracion": 5.666666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:02:10",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:02:24",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:02:27",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "cabeceo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:07"
+    },
+    {
+        "tipo": "microsueño",
+        "fecha": "2025-11-18",
+        "hora": "23:03:08",
+        "duracion": 2.4583333333333335
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:10",
+        "duracion": 0.8333333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:17",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:24",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:24",
+        "duracion": 0.25
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:27",
+        "duracion": 0.5833333333333334
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:30",
+        "duracion": 1.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:39",
+        "duracion": 0.3333333333333333
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:03:40",
+        "duracion": 0.4166666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:04:00",
+        "duracion": 0.875
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:04:00",
+        "duracion": 0.625
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:04:01",
+        "duracion": 0.2916666666666667
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:04:09",
+        "duracion": 0.375
+    },
+    {
+        "tipo": "parpadeo_largo",
+        "fecha": "2025-11-18",
+        "hora": "23:04:11",
+        "duracion": 0.875
+    }
+]
